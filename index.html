@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rajeev Kumar Pandey — Director, Subhash Public School Noneya</title>
 <meta name="description" content="Rajeev Kumar Pandey — Director of Subhash Public School, Noneya. Public speaker, educational leader, and community builder in Paharpur, East Champaran.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e0b866'/%3E%3Cstop offset='1' stop-color='%238a2b3d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230c0e14'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' text-anchor='middle' fill='%230c0e14'%3ERP%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e0b866'/%3E%3Cstop offset='1' stop-color='%238a2b3d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230c0e14'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' text-anchor='middle' fill='%230c0e14'%3ERP%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0c0e14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -147,6 +150,8 @@
   .school{ background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
   .school-intro{ max-width:760px; color:var(--muted); font-size:16.5px; margin-bottom:56px; }
   .school-intro strong{ color:var(--cream); }
+  .school-banner{ border-radius:16px; overflow:hidden; border:1px solid var(--line-strong); box-shadow:var(--shadow-lg); margin-bottom:48px; }
+  .school-banner img{ width:100%; height:340px; object-fit:cover; display:block; }
   .pillar-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
   .pillar{ background:var(--panel-2); border:1px solid var(--line); border-radius:14px; padding:28px 24px; }
   .pillar-icon{ width:46px; height:46px; border-radius:12px; background:linear-gradient(145deg, var(--maroon-soft), var(--maroon)); display:flex; align-items:center; justify-content:center; margin-bottom:18px; color:var(--cream); box-shadow:0 10px 20px rgba(138,43,61,0.28); }
@@ -160,21 +165,21 @@
   .exp-item:last-child{ padding-bottom:0; }
   .exp-dot{ width:47px; height:47px; border-radius:50%; background:var(--panel); border:1px solid var(--line-strong); display:flex; align-items:center; justify-content:center; font-family:var(--display); font-weight:700; color:var(--gold); flex-shrink:0; z-index:1; }
   .exp-item.current .exp-dot{ background:linear-gradient(145deg, var(--gold-soft), var(--gold)); color:#1c1204; box-shadow:0 8px 18px rgba(201,151,62,0.3); }
-  .exp-body{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px 24px; flex:1; }
+  .exp-body{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px 24px; flex:1; display:flex; align-items:center; justify-content:space-between; gap:18px; }
   .exp-role{ font-family:var(--display); font-size:18px; font-weight:600; }
   .exp-period{ font-size:12.5px; color:var(--gold-soft); font-weight:700; letter-spacing:0.04em; margin-top:4px; }
   .exp-tag{ display:inline-block; margin-top:10px; font-size:11px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); }
+  .exp-thumb{ width:64px; height:64px; border-radius:10px; object-fit:cover; border:1px solid var(--line-strong); flex-shrink:0; }
+  @media (max-width:600px){ .exp-body{ flex-direction:column; align-items:flex-start; } }
 
   /* ---------- gallery ---------- */
   .gallery-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-  .gtile{ position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid var(--line); box-shadow:var(--shadow-lg);
-    background:
-      radial-gradient(circle at 25% 20%, rgba(201,151,62,0.20), transparent 55%),
-      radial-gradient(circle at 80% 85%, rgba(138,43,61,0.22), transparent 55%),
-      var(--panel-2);
-  }
-  .gtile .gnum{ position:absolute; top:16px; left:16px; font-family:var(--display); font-size:13px; color:var(--gold-soft); border:1px solid var(--line-strong); border-radius:999px; padding:4px 12px; background:rgba(12,14,20,0.4); }
-  .gtile .gcap{ position:absolute; left:18px; right:18px; bottom:16px; }
+  .gtile{ position:relative; aspect-ratio:4/3; border-radius:14px; overflow:hidden; border:1px solid var(--line); box-shadow:var(--shadow-lg); background:var(--panel-2); }
+  .gtile img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+  .gtile:hover img{ transform:scale(1.06); }
+  .gtile::before{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(12,14,20,0) 40%, rgba(12,14,20,0.88) 100%); z-index:1; }
+  .gtile .gnum{ position:absolute; top:16px; left:16px; font-family:var(--display); font-size:13px; color:var(--gold-soft); border:1px solid var(--line-strong); border-radius:999px; padding:4px 12px; background:rgba(12,14,20,0.5); z-index:2; backdrop-filter:blur(4px); }
+  .gtile .gcap{ position:absolute; left:18px; right:18px; bottom:16px; z-index:2; }
   .gtile .gcap h4{ font-size:16px; font-family:var(--display); font-weight:600; }
   .gtile .gcap span{ font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-soft); font-weight:700; }
 
@@ -338,6 +343,13 @@
 
       <div class="about-grid">
         <div class="id-card reveal">
+          <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line);">
+            <img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/director%20sir%20profile.jpg" alt="Rajeev Kumar Pandey profile photo" style="width:64px; height:64px; border-radius:50%; object-fit:cover; border:2px solid var(--line-strong);">
+            <div>
+              <div style="font-family:var(--display); font-weight:600; font-size:17px;">Rajeev Kumar Pandey</div>
+              <div style="font-size:12px; color:var(--muted); margin-top:2px;">Director, Subhash Public School</div>
+            </div>
+          </div>
           <div class="id-row"><span>Name</span><span>Rajeev Kumar Pandey</span></div>
           <div class="id-row"><span>Address</span><span>Noneya Pandey Tola, Paharpur, East Champaran</span></div>
           <div class="id-row"><span>Zip Code</span><span>845422</span></div>
@@ -367,6 +379,10 @@
         <h2>Subhash Public School</h2>
       </div>
       <p class="school-intro reveal">The school has <strong>11+ years</strong> of glorious history. It is one of the oldest and best schools in Noneya, Paharpur (East Champaran, Bihar) — founded on <strong>2nd April 2011</strong>, and led since then by Director Rajeev Kumar Pandey.</p>
+
+      <div class="school-banner reveal">
+        <img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/spsbuilding1.jpg" alt="Subhash Public School campus building" loading="lazy">
+      </div>
 
       <div class="pillar-grid">
         <div class="pillar reveal">
@@ -412,25 +428,34 @@
         <div class="exp-item reveal">
           <div class="exp-dot">2</div>
           <div class="exp-body">
-            <div class="exp-role">Senior Team Manager, Reliance Life Insurance Service</div>
-            <div class="exp-period">April 2008 – August 2010</div>
-            <span class="exp-tag">Corporate leadership &amp; sales management</span>
+            <div>
+              <div class="exp-role">Senior Team Manager, Reliance Life Insurance Service</div>
+              <div class="exp-period">April 2008 – August 2010</div>
+              <span class="exp-tag">Corporate leadership &amp; sales management</span>
+            </div>
+            <img class="exp-thumb" src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/reliance.jpg" alt="Reliance Life Insurance Service">
           </div>
         </div>
         <div class="exp-item reveal">
           <div class="exp-dot">3</div>
           <div class="exp-body">
-            <div class="exp-role">Nehru Yuwa Kendra</div>
-            <div class="exp-period">2014 – 2017</div>
-            <span class="exp-tag">Youth development &amp; community work</span>
+            <div>
+              <div class="exp-role">Nehru Yuwa Kendra</div>
+              <div class="exp-period">2014 – 2017</div>
+              <span class="exp-tag">Youth development &amp; community work</span>
+            </div>
+            <img class="exp-thumb" src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/nehruyuwakendra.jpg" alt="Nehru Yuwa Kendra">
           </div>
         </div>
         <div class="exp-item current reveal">
           <div class="exp-dot">4</div>
           <div class="exp-body">
-            <div class="exp-role">Director, Subhash Public School</div>
-            <div class="exp-period">2011 – Present</div>
-            <span class="exp-tag">Currently working here</span>
+            <div>
+              <div class="exp-role">Director, Subhash Public School</div>
+              <div class="exp-period">2011 – Present</div>
+              <span class="exp-tag">Currently working here</span>
+            </div>
+            <img class="exp-thumb" src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/spsbuilding1.jpg" alt="Subhash Public School">
           </div>
         </div>
       </div>
@@ -445,12 +470,15 @@
         <h2>Gallery</h2>
       </div>
       <div class="gallery-grid">
-        <div class="gtile tilt reveal"><span class="gnum">01</span><div class="gcap"><h4>Hosting an Event at Makhaniya</h4><span>Chief Speaker</span></div></div>
-        <div class="gtile tilt reveal"><span class="gnum">02</span><div class="gcap"><h4>Samuhik Vivaah</h4><span>Media</span></div></div>
-        <div class="gtile tilt reveal"><span class="gnum">03</span><div class="gcap"><h4>With Parents in School</h4><span>spsnoneya</span></div></div>
-        <div class="gtile tilt reveal"><span class="gnum">04</span><div class="gcap"><h4>Morning Assembly</h4><span>spsnoneya</span></div></div>
-        <div class="gtile tilt reveal"><span class="gnum">05</span><div class="gcap"><h4>Distributing Awards</h4><span>spsnoneya</span></div></div>
-        <div class="gtile tilt reveal"><span class="gnum">06</span><div class="gcap"><h4>Sports Day</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/Assembly.jpg" alt="Morning Assembly at Subhash Public School" loading="lazy"><span class="gnum">01</span><div class="gcap"><h4>Morning Assembly</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/award%20distribution.jpg" alt="Distributing Awards" loading="lazy"><span class="gnum">02</span><div class="gcap"><h4>Distributing Awards</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/makhaniya3.jpg" alt="Hosting an Event at Makhaniya" loading="lazy"><span class="gnum">03</span><div class="gcap"><h4>Event at Makhaniya</h4><span>Chief Speaker</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/Saraswati%20Puja-%20Director%20sir.jpg" alt="Saraswati Puja Celebration" loading="lazy"><span class="gnum">04</span><div class="gcap"><h4>Saraswati Puja Celebration</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/ScienceComp6.jpg" alt="Annual Science Competition" loading="lazy"><span class="gnum">05</span><div class="gcap"><h4>Annual Science Competition</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/guest3.jpg" alt="Guest Speaker Session" loading="lazy"><span class="gnum">06</span><div class="gcap"><h4>Guest Speaker Session</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/spsbuilding1.jpg" alt="Subhash Public School Campus" loading="lazy"><span class="gnum">07</span><div class="gcap"><h4>School Campus</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/tour2.jpg" alt="Educational Tour" loading="lazy"><span class="gnum">08</span><div class="gcap"><h4>Educational Tour</h4><span>spsnoneya</span></div></div>
+        <div class="gtile tilt reveal"><img src="https://raw.githubusercontent.com/spsnoneya/Portfolio/main/images/achievement1.jpg" alt="Achievement and Recognition" loading="lazy"><span class="gnum">09</span><div class="gcap"><h4>Achievements &amp; Recognition</h4><span>spsnoneya</span></div></div>
       </div>
     </div>
   </section>
